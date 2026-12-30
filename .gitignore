@@ -3,7 +3,8 @@ Thumbs.db
 *.swp
 .vscode/
 .idea/
-.claude/settings.local.json
+.claude/
+CLAUDE.md
 
 # Raw photos dropped in the repo root: never published as-is.
 # Reviewed, compressed copies go to site/assets/.

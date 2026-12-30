@@ -20,7 +20,6 @@ Then open http://localhost:8000.
 - `site/styles.css`: all styles. Colours, spacing and fonts are variables at the top.
 - `site/assets/`: photos, the map picture and the sparrow logo.
 - `docs/BRIEF.md`: the facts about the playgroup and the decisions still open.
-- `CLAUDE.md`: conventions for working on the site, including the privacy rules.
 
 ## Changing content
 
