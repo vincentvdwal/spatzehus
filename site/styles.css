@@ -303,9 +303,42 @@ img {
 
 .info-table tbody tr:last-child td { border-bottom: 0; }
 
+.price {
+  margin-top: var(--space-3);
+  font-size: 1.15rem;
+}
+
 .note {
   margin-top: var(--space-2);
   color: var(--color-muted);
+}
+
+.location {
+  display: grid;
+  gap: var(--space-4);
+  align-items: start;
+}
+
+.map {
+  margin: 0;
+}
+
+.map > a {
+  display: block;
+}
+
+.map img {
+  display: block;
+  width: 100%;
+  border: 0.3rem solid var(--color-card);
+  border-radius: var(--radius);
+  box-shadow: 0 0.5rem 1.5rem rgb(108 105 101 / 0.18);
+}
+
+.map figcaption {
+  margin-top: var(--space-1);
+  color: var(--color-muted);
+  font-size: 0.9rem;
 }
 
 address {
@@ -344,6 +377,10 @@ address {
   }
 
   .wave { height: 4rem; }
+
+  .location {
+    grid-template-columns: 1fr 1.4fr;
+  }
 
   .gallery {
     grid-template-columns: repeat(4, 1fr);

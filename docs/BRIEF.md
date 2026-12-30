@@ -7,7 +7,8 @@ Anything still marked TODO will be asked about rather than guessed.
 
 - Name: Spielgruppe Spatzehus
 - Place (town, venue): Füllinsdorf, Kath. Pfarreizentrum Dreikönig
-- Run by (association, person, parish, ...): TODO
+- Run by (association, person, parish, ...): led by Sandra Sütterlin (name is
+  public on the site)
 - Age range of the children: TODO
 - Group size and number of leaders: TODO
 - What a session looks like (free play, crafts, outdoors, snack, ...): TODO
@@ -15,9 +16,10 @@ Anything still marked TODO will be asked about rather than guessed.
 
 ## Practical information
 
-- Days and times: TODO
+- Days and times: Tuesday and Thursday, 9:00–11:30
 - Term dates and holidays: TODO
-- Prices (per session, per term, trial session): TODO
+- Prices (per session, per term, trial session): CHF 550 per semester (half a
+  year) for one morning a week. Trial session TODO
 - What children should bring: TODO
 - How to register (email, phone, form, waiting list): TODO
 
@@ -32,7 +34,7 @@ Anything still marked TODO will be asked about rather than guessed.
 ## Site
 
 - Language(s): German (Swiss spelling, no ß)
-- Domain: spatzehus.ch (bought; DNS setup described in README.md)
+- Domain: spatzehus.ch (bought; DNS records set at the registrar)
 - Hosting: GitHub Pages
 - Pages wanted beyond the one-page start (team, gallery, news, downloads): TODO
 
@@ -58,7 +60,8 @@ Anything still marked TODO will be asked about rather than guessed.
 ## Open decisions
 
 - [ ] Contact form or just email link?
-- [ ] Map: static image with a link, or an embedded map (loads a third party)?
+- [x] Map: static image (`site/assets/karte.png`, from OpenStreetMap tiles, zoom 17,
+      centred on 47.50352, 7.72695) that links to Google Maps. No embed.
 - [ ] Does anyone non-technical need to edit the content later?
 
 ## Unconfirmed: found in public listings, check before using
@@ -67,7 +70,7 @@ From the Füllinsdorf municipal site and the spielgruppe.ch directory (2026-12-3
 These may be out of date. Nothing here is on the site yet.
 
 - Ages: about 2½ until kindergarten; groups of about ten.
-- Mornings on all five weekdays; one to three sessions a week.
-- CHF 550 per semester for one morning a week (old figure).
+- One to three sessions a week (the listing shows mornings on all five weekdays;
+  the site now says Tuesday and Thursday).
 - Registration contact and leaders are named there with a phone number and email.
   Not copied here; confirm which contact details are meant to be public.

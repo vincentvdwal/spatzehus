@@ -1,6 +1,10 @@
-# Playgroup website
+# Spielgruppe Spatzehus
 
-Static website for a children's playgroup. Plain HTML and CSS, no build step.
+Website of the Spielgruppe Spatzehus, a playgroup in Füllinsdorf, Switzerland:
+**[spatzehus.ch](https://spatzehus.ch)**
+
+The site is one page of plain HTML and CSS. There is no build step and it loads
+nothing from third parties. Everything that gets published lives in `site/`.
 
 ## Preview locally
 
@@ -10,38 +14,22 @@ python3 -m http.server 8000 --directory site
 
 Then open http://localhost:8000.
 
-## Work on it with Claude Code
+## Where things are
 
-1. Fill in `docs/BRIEF.md`.
-2. Run `claude` in this folder. `CLAUDE.md` is loaded automatically.
-3. A good first prompt:
+- `site/index.html`: the page itself, in German.
+- `site/styles.css`: all styles. Colours, spacing and fonts are variables at the top.
+- `site/assets/`: photos, the map picture and the sparrow logo.
+- `docs/BRIEF.md`: the facts about the playgroup and the decisions still open.
+- `CLAUDE.md`: conventions for working on the site, including the privacy rules.
 
-   > Read docs/BRIEF.md and replace the placeholders in site/ with real content.
-   > Ask me about anything still marked TODO before you guess.
+## Changing content
 
-## Publish on GitHub Pages
+Text in square brackets, like `[Telefon]`, is a placeholder for a fact that is
+still missing. Record new facts in `docs/BRIEF.md` first, then update the page.
 
-1. Push this folder to a public GitHub repository, branch `main`.
-2. Repository Settings → Pages → Source: **GitHub Actions**.
-3. Every push to `main` now publishes the `site/` folder.
+Photos must not show recognisable children or readable names. Compress them
+before adding them to `site/assets/`.
 
-### Custom domain (spatzehus.ch)
+## Publishing
 
-1. Repository Settings → Pages → Custom domain: enter `spatzehus.ch` and save.
-2. At the registrar's DNS settings, add four A records for the bare domain (`@`):
-   `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`.
-3. Add a CNAME record for `www` pointing to `vincentvdwal.github.io`, so
-   www.spatzehus.ch redirects to spatzehus.ch.
-4. Wait until the Pages settings show the DNS check as successful, then tick
-   "Enforce HTTPS".
-
-No `CNAME` file is needed in `site/`: with the GitHub Actions deployment the
-domain is stored in the repository settings.
-
-## Publish somewhere else
-
-Upload the contents of `site/` to any web host, for example:
-
-```
-rsync -av --delete site/ user@host:/path/to/webroot/
-```
+Every push to `main` publishes the `site/` folder to spatzehus.ch.

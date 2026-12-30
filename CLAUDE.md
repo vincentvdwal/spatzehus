@@ -75,8 +75,8 @@ Pushing to `main` publishes `site/` to GitHub Pages through
 Pages → Source: "GitHub Actions".
 
 The custom domain is spatzehus.ch. It is set under Settings → Pages plus DNS
-records at the registrar (steps in `README.md`); no `CNAME` file is needed with
-the GitHub Actions deployment.
+records at the registrar; no `CNAME` file is needed with the GitHub Actions
+deployment.
 
 The same `site/` folder can instead be uploaded unchanged to any ordinary web
 host (rsync or SFTP), since nothing in it depends on GitHub.
