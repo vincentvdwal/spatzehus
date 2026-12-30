@@ -42,8 +42,7 @@ Anything still marked TODO will be asked about rather than guessed.
 
 - Feeling it should give (calm, colourful, natural, playful, ...): TODO
 - Existing logo or colours: TODO
-- Sites we like: https://spielgruppe-wundergarten.ch/ (warm cream and terracotta
-  palette, soft wave dividers, sections on play, small groups and registration)
+- Look: warm cream and terracotta palette, soft wave divider under the intro
 - Form of address for parents (formal or informal): informal, "du"
 
 ## Photos
