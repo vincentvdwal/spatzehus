@@ -23,7 +23,7 @@ Then open http://localhost:8000.
 
 ## Changing content
 
-Text in square brackets, like `[Anfahrt, Parkplätze, welcher Eingang.]`, is a
+Text in square brackets, like `[Verantwortlich für diese Website: Name]`, is a
 placeholder for a fact that is still missing. Record new facts in
 `docs/BRIEF.md` first, then update the page.
 

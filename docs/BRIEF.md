@@ -35,6 +35,8 @@ Anything still marked TODO will be asked about rather than guessed.
 - Public phone number, if any: none; no phone number on the site
 - Address shown on the site: Spielgruppe Spatzehus, Kath. Pfarreizentrum Dreikönig,
   Mühlemattstrasse 2, 4414 Füllinsdorf
+- Parking: free, under the building, any space. No description of the entrance
+  on the site; it is easy to find.
 - Who is named as responsible for the site (imprint): TODO
 
 ## Site
