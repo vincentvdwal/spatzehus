@@ -51,7 +51,7 @@
     <section id="ueber-uns" class="section">
       <div class="wrap">
         <h2>Was wir zusammen machen</h2>
-        <p class="intro">Unser Spielgruppenraum ist im Katholischen Pfarreizentrum Dreikönig in Füllinsdorf. Geleitet wird die Spielgruppe von Sandra Sütterlin. [Für welches Alter die Spielgruppe ist und was uns wichtig ist.]</p>
+        <p class="intro">Unser Spielgruppenraum ist im Katholischen Pfarreizentrum Dreikönig in Füllinsdorf. Geleitet wird die Spielgruppe von Sandra Sütterlin und Ebru Yegen. [Für welches Alter die Spielgruppe ist und was uns wichtig ist.]</p>
         <ul class="cards">
           <li class="card">
             <img src="assets/eulen.jpg" alt="Gebastelte Eulen aus Papier und echten Federn sitzen an der Wand auf Ästen aus Krepppapier." width="1000" height="750" loading="lazy">
@@ -103,7 +103,9 @@
             <tr><td>Donnerstag</td><td>9:00–11:30 Uhr</td></tr>
           </tbody>
         </table>
+        <p>Dein Kind kann an einem oder an beiden Morgen kommen.</p>
         <p class="price">Kosten: <strong>CHF 550.–</strong> pro Semester (ein halbes Jahr) für einen Morgen pro Woche.</p>
+        <p>Die Gemeinde Füllinsdorf vergünstigt den Spielgruppenbesuch für Kinder, die vor dem Kindergarten Sprachförderung brauchen. Mehr dazu bei der Gemeinde: <a href="https://www.fuellinsdorf.ch/verwaltung/dienstleistungen-az/Fr%C3%BChe%20Sprachf%C3%B6rderung.html/137/egov_service/662" rel="noopener">Frühe Sprachförderung</a>.</p>
         <p class="note">[Alter der Kinder, Semesterdaten, Schnuppermorgen, was dein Kind mitbringen soll.]</p>
       </div>
     </section>
@@ -138,11 +140,28 @@
     <section id="kontakt" class="section">
       <div class="wrap">
         <h2>Kontakt &amp; Anmeldung</h2>
-        <p>[Wer antwortet und wie schnell du in der Regel eine Antwort bekommst.]</p>
-        <p>
-          <a class="button" href="mailto:[E-Mail]">Schreib uns eine E-Mail</a>
-        </p>
-        <p>Oder ruf an: <a href="tel:[Telefon]">[Telefon]</a></p>
+        <p class="intro">Hast du eine Frage oder Interesse an einem Platz? Schreib uns, wir melden uns bei dir.</p>
+        <form class="contact-form" action="https://forms.un-static.com/forms/36fefe17881164262db5a03379decb1b7b695a9e" method="post">
+          <p class="field">
+            <label for="kontakt-name">Dein Name</label>
+            <input id="kontakt-name" name="name" type="text" autocomplete="name" required>
+          </p>
+          <p class="field">
+            <label for="kontakt-email">Deine E-Mail-Adresse</label>
+            <input id="kontakt-email" name="email" type="email" autocomplete="email" required>
+          </p>
+          <p class="field">
+            <label for="kontakt-nachricht">Deine Nachricht</label>
+            <textarea id="kontakt-nachricht" name="nachricht" rows="6" required></textarea>
+          </p>
+          <p class="form-trap" aria-hidden="true">
+            <label for="kontakt-website">Dieses Feld bitte leer lassen</label>
+            <input id="kontakt-website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </p>
+          <p class="form-note">Deine Angaben werden über den Formulardienst Un-static (Server in Deutschland) an uns weitergeleitet. Wir verwenden sie nur, um dir zu antworten.</p>
+          <p><button class="button" type="submit">Nachricht senden</button></p>
+        </form>
+        <p class="note">Oder schreib direkt an <a href="mailto:sandra@suetterlin.ch">sandra@suetterlin.ch</a>.</p>
       </div>
     </section>
   </main>

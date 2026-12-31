@@ -227,7 +227,10 @@ img {
 .button {
   display: inline-block;
   padding: 0.75rem 1.5rem;
+  border: 0;
   border-radius: 999px;
+  font: inherit;
+  cursor: pointer;
   background: var(--color-accent);
   color: var(--color-accent-text);
   font-weight: 600;
@@ -287,6 +290,7 @@ img {
 .info-table {
   width: 100%;
   max-width: 40rem;
+  margin-bottom: var(--space-2);
   border-collapse: collapse;
   background: var(--color-card);
   border: 1px solid var(--color-border);
@@ -337,6 +341,50 @@ img {
 
 .map figcaption {
   margin-top: var(--space-1);
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
+.contact-form {
+  max-width: 34rem;
+  margin-block: var(--space-3);
+  padding: var(--space-3);
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+.contact-form p:last-child { margin-bottom: 0; }
+
+.field label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: 600;
+}
+
+.field input,
+.field textarea {
+  display: block;
+  width: 100%;
+  padding: 0.65rem 0.8rem;
+  border: 1px solid var(--color-muted);
+  border-radius: 0.5rem;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font: inherit;
+}
+
+.field textarea {
+  resize: vertical;
+}
+
+/* Spam trap: people never see or reach this field, simple bots fill it in. */
+.form-trap {
+  position: absolute;
+  left: -999rem;
+}
+
+.form-note {
   color: var(--color-muted);
   font-size: 0.9rem;
 }

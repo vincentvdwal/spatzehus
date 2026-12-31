@@ -7,8 +7,8 @@ Anything still marked TODO will be asked about rather than guessed.
 
 - Name: Spielgruppe Spatzehus
 - Place (town, venue): Füllinsdorf, Kath. Pfarreizentrum Dreikönig
-- Run by (association, person, parish, ...): led by Sandra Sütterlin (name is
-  public on the site)
+- Run by (association, person, parish, ...): led by Sandra Sütterlin and Ebru
+  Yegen (both names are public on the site)
 - Age range of the children: TODO
 - Group size and number of leaders: TODO
 - What a session looks like (free play, crafts, outdoors, snack, ...): TODO
@@ -19,14 +19,20 @@ Anything still marked TODO will be asked about rather than guessed.
 - Days and times: Tuesday and Thursday, 9:00–11:30
 - Term dates and holidays: TODO
 - Prices (per session, per term, trial session): CHF 550 per semester (half a
-  year) for one morning a week. Trial session TODO
+  year) for one morning a week. The site links to the municipality's page on
+  early language support (reduced fee for children who need it). Trial session TODO
 - What children should bring: TODO
-- How to register (email, phone, form, waiting list): TODO
+- How to register (email, phone, form, waiting list): paper registration form
+  (one or two mornings a week), signed and returned by post to the leader; the
+  registration is binding and reserves a place. Decided flow: parents first
+  write through the contact form on the site (question or interest in a place),
+  then finalise with the paper form, offered as a PDF download. The PDF is not
+  on the site yet. No online form that collects data about the child.
 
 ## Contact
 
-- Public email address: TODO
-- Public phone number, if any: TODO
+- Public email address: sandra@suetterlin.ch
+- Public phone number, if any: none; no phone number on the site
 - Address shown on the site: Spielgruppe Spatzehus, Kath. Pfarreizentrum Dreikönig,
   Mühlemattstrasse 2, 4414 Füllinsdorf
 - Who is named as responsible for the site (imprint): TODO
@@ -41,7 +47,8 @@ Anything still marked TODO will be asked about rather than guessed.
 ## Look and tone
 
 - Feeling it should give (calm, colourful, natural, playful, ...): TODO
-- Existing logo or colours: TODO
+- Existing logo or colours: the registration form carries a mascot, a brown
+  sparrow with a red backpack. Not used on the site yet. Colours TODO
 - Look: warm cream and terracotta palette, soft wave divider under the intro
 - Form of address for parents (formal or informal): informal, "du"
 
@@ -58,7 +65,9 @@ Anything still marked TODO will be asked about rather than guessed.
 
 ## Open decisions
 
-- [ ] Contact form or just email link?
+- [x] Contact form: yes, through the form service Un-static (hosted in Germany).
+      Fields are name, email and message only, nothing about the child. After
+      sending, the service should redirect to `danke.html` (set in its dashboard).
 - [x] Map: static image (`site/assets/karte.png`, from OpenStreetMap tiles, zoom 17,
       centred on 47.50352, 7.72695) that links to Google Maps. No embed.
 - [ ] Does anyone non-technical need to edit the content later?

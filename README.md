@@ -23,8 +23,9 @@ Then open http://localhost:8000.
 
 ## Changing content
 
-Text in square brackets, like `[Telefon]`, is a placeholder for a fact that is
-still missing. Record new facts in `docs/BRIEF.md` first, then update the page.
+Text in square brackets, like `[Anfahrt, Parkplätze, welcher Eingang.]`, is a
+placeholder for a fact that is still missing. Record new facts in
+`docs/BRIEF.md` first, then update the page.
 
 Photos must not show recognisable children or readable names. Compress them
 before adding them to `site/assets/`.
