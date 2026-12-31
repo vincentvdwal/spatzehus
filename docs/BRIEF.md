@@ -9,7 +9,7 @@ Anything still marked TODO will be asked about rather than guessed.
 - Place (town, venue): Füllinsdorf, Kath. Pfarreizentrum Dreikönig
 - Run by (association, person, parish, ...): led by Sandra Sütterlin and Ebru
   Yegen (both names are public on the site)
-- Age range of the children: TODO
+- Age range of the children: from 2½ years until kindergarten
 - Group size and number of leaders: TODO
 - What a session looks like (free play, crafts, outdoors, snack, ...): TODO
 - Anything that makes it special (forest days, bilingual, ...): TODO
@@ -77,7 +77,7 @@ Anything still marked TODO will be asked about rather than guessed.
 From the Füllinsdorf municipal site and the spielgruppe.ch directory (2026-12-30).
 These may be out of date. Nothing here is on the site yet.
 
-- Ages: about 2½ until kindergarten; groups of about ten.
+- Groups of about ten.
 - One to three sessions a week (the listing shows mornings on all five weekdays;
   the site now says Tuesday and Thursday).
 - Registration contact and leaders are named there with a phone number and email.
