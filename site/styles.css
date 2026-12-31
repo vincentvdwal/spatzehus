@@ -345,6 +345,10 @@ img {
   font-size: 0.9rem;
 }
 
+.subheading {
+  margin-top: var(--space-4);
+}
+
 .contact-form {
   max-width: 34rem;
   margin-block: var(--space-3);

@@ -20,14 +20,16 @@ Anything still marked TODO will be asked about rather than guessed.
 - Term dates and holidays: TODO
 - Prices (per session, per term, trial session): CHF 550 per semester (half a
   year) for one morning a week. The site links to the municipality's page on
-  early language support (reduced fee for children who need it). Trial session TODO
-- What children should bring: TODO
+  early language support (reduced fee for children who need it). A trial morning is possible.
+- What children should bring: TODO, will follow
 - How to register (email, phone, form, waiting list): paper registration form
   (one or two mornings a week), signed and returned by post to the leader; the
   registration is binding and reserves a place. Decided flow: parents first
   write through the contact form on the site (question or interest in a place),
-  then finalise with the paper form, offered as a PDF download. The PDF is not
-  on the site yet. No online form that collects data about the child.
+  then finalise with the paper form, offered as a PDF download
+  (`site/assets/anmeldeformular.pdf`). The form carries the leader's postal
+  address as return address; publishing it with the form is agreed. No online
+  form that collects data about the child.
 
 ## Contact
 
@@ -37,7 +39,8 @@ Anything still marked TODO will be asked about rather than guessed.
   Mühlemattstrasse 2, 4414 Füllinsdorf
 - Parking: free, under the building, any space. No description of the entrance
   on the site; it is easy to find.
-- Who is named as responsible for the site (imprint): TODO
+- Who is named as responsible for the site (imprint): nobody; the line was
+  removed from the footer on request
 
 ## Site
 
