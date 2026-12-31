@@ -33,3 +33,13 @@ before adding them to `site/assets/`.
 ## Publishing
 
 Every push to `main` publishes the `site/` folder to spatzehus.ch.
+
+## Licence
+
+The code (HTML, CSS and the deployment workflow) is released under the
+[MIT licence](LICENSE).
+
+The licence does not cover the content: the photos, texts and logo belong to
+the Spielgruppe Spatzehus and may not be reused without permission. The map
+picture is © [OpenStreetMap](https://www.openstreetmap.org/copyright)
+contributors.
