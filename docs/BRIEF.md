@@ -52,8 +52,12 @@ Anything still marked TODO will be asked about rather than guessed.
 ## Look and tone
 
 - Feeling it should give (calm, colourful, natural, playful, ...): TODO
-- Existing logo or colours: the registration form carries a mascot, a brown
-  sparrow with a red backpack. Not used on the site yet. Colours TODO
+- Logo: hand-sketched sparrow with a peach cheek (brand handover, January
+  2027). The bird alone is used in the site header, on the thank-you page and
+  as the favicon; the full emblem with the name is on the registration form.
+  Show the bird at 64 px or wider and the full emblem at 180 px or wider.
+- Colours: the site keeps its own palette (CSS variables in `styles.css`). The
+  palette and fonts suggested in the handover were reviewed and not adopted.
 - Look: warm cream and terracotta palette, soft wave divider under the intro
 - Form of address for parents (formal or informal): informal, "du"
 

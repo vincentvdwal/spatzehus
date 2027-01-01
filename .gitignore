@@ -19,3 +19,10 @@ CLAUDE.md
 /*.webp
 /*.pdf
 /playgroup-site-starter.zip
+
+# Brand handover package: only the files in use are copied to site/assets/.
+/Spatzehus_Brand_Handover.zip
+/Spatzehus_Brand_Handover/
+
+# Logo drafts
+/entwuerfe/
