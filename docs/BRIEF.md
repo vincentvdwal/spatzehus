@@ -66,9 +66,14 @@ Anything still marked TODO will be asked about rather than guessed.
 - Domain: spatzehus.ch (bought; DNS records set at the registrar)
 - Hosting: GitHub Pages
 - Pages wanted beyond the one-page start (team, gallery, news, downloads):
-  `rahmenbedingungen.html` (terms), `sprachfoerderkonzept.html` (language
-  support concept) and `datenschutz.html` (privacy), all linked from the
-  footer. Others: TODO
+  `paedagogik.html` (pedagogy), `sprachfoerderkonzept.html` (language support
+  concept), `rahmenbedingungen.html` (terms) and `datenschutz.html` (privacy),
+  all linked from the footer. Others: TODO
+- Pedagogy page (`paedagogik.html`): the nine principles of the
+  "Spielgruppenpädagogik" brochure by IG Spielgruppen Schweiz (2nd edition
+  2019), each with a short text in our own words. The brochure is copyrighted:
+  link to it, do not copy its text or host the PDF. The short texts were
+  written for the site and still need the leaders' approval.
 - Official documents on the site are in the formal "Sie": terms, privacy
   policy and language support concept. The main page stays in "du".
 - Privacy page (`datenschutz.html`): the playgroup's own Datenschutzerklärung

@@ -270,6 +270,28 @@ img {
 
 .card-body p:last-child { margin-bottom: 0; }
 
+/* Numbered cards: the nine principles on the Pädagogik page */
+ol.cards {
+  counter-reset: card;
+}
+
+ol.cards .card-body::before {
+  counter-increment: card;
+  content: counter(card);
+  display: block;
+  margin-bottom: var(--space-1);
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--color-accent);
+}
+
+.source {
+  max-width: 40rem;
+  margin-top: var(--space-4);
+}
+
 .gallery {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
