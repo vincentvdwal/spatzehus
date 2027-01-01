@@ -71,8 +71,9 @@ Anything still marked TODO will be asked about rather than guessed.
   all linked from the footer. Others: TODO
 - Membership: the playgroup is a member of the Schweizerischer
   Spielgruppen-LeiterInnen-Verband (SSLV); stated on the pedagogy page.
-- Main page section "Gut zu wissen": language support, pedagogy and what the
-  child brings, as three cards. It has no entry in the navigation.
+- Main page section "Gut zu wissen": one panel with language support and
+  pedagogy on one side and what the child brings on the other. It has no entry
+  in the navigation.
 - Pedagogy page (`paedagogik.html`): the nine principles of the
   "Spielgruppenpädagogik" brochure by IG Spielgruppen Schweiz (2nd edition
   2019), each with a short text in our own words. The brochure is copyrighted:

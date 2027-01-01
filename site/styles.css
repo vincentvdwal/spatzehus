@@ -385,6 +385,34 @@ ol.cards .card-body::before {
   list-style: disc;
 }
 
+.plain-list li::marker {
+  color: var(--color-accent-soft);
+}
+
+/* "Gut zu wissen": one panel, text on one side, the list on the other */
+.know {
+  display: grid;
+  gap: var(--space-3);
+  margin-top: var(--space-3);
+  padding: var(--space-3);
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+.know h3:not(:first-child) {
+  margin-top: var(--space-3);
+}
+
+.know p:last-child {
+  margin-bottom: 0;
+}
+
+.know-list {
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--color-border);
+}
+
 /* Text pages: Rahmenbedingungen, Datenschutz */
 .prose > * {
   max-width: 42rem;
@@ -507,6 +535,19 @@ address {
 
   .location {
     grid-template-columns: 1fr 1.4fr;
+  }
+
+  .know {
+    grid-template-columns: 1.3fr 1fr;
+    gap: var(--space-4);
+    padding: var(--space-4);
+  }
+
+  .know-list {
+    padding-top: 0;
+    padding-left: var(--space-4);
+    border-top: 0;
+    border-left: 1px solid var(--color-border);
   }
 
   .gallery {
