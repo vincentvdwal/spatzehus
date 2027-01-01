@@ -17,15 +17,28 @@ Then open http://localhost:8000.
 ## Where things are
 
 - `site/index.html`: the page itself, in German.
+- `site/danke.html`: the thank-you page shown after the contact form is sent.
+- `site/404.html`: the page shown for addresses that do not exist.
 - `site/styles.css`: all styles. Colours, spacing and fonts are variables at the top.
-- `site/assets/`: photos, the map picture and the sparrow logo.
+- `site/assets/`: photos, the map picture, the sparrow logo and the registration
+  form (PDF).
 - `docs/BRIEF.md`: the facts about the playgroup and the decisions still open.
+
+## Contact form
+
+The contact form posts to [Un-static](https://un-static.com), a form service
+hosted in Germany, which forwards each message by email to the playgroup. The
+form asks for a name, an email address and a message, nothing about the child.
+
+The redirect to the thank-you page and the spam protection are set in the
+Un-static dashboard, not in this repository.
+
+Registration itself stays on paper: parents download the form, sign it and post
+it back.
 
 ## Changing content
 
-Text in square brackets, like `[Zeit]`, is a
-placeholder for a fact that is still missing. Record new facts in
-`docs/BRIEF.md` first, then update the page.
+Record new facts in `docs/BRIEF.md` first, then update the page.
 
 Photos must not show recognisable children or readable names. Compress them
 before adding them to `site/assets/`.
@@ -39,7 +52,7 @@ Every push to `main` publishes the `site/` folder to spatzehus.ch.
 The code (HTML, CSS and the deployment workflow) is released under the
 [MIT licence](LICENSE).
 
-The licence does not cover the content: the photos, texts and logo belong to
-the Spielgruppe Spatzehus and may not be reused without permission. The map
-picture is © [OpenStreetMap](https://www.openstreetmap.org/copyright)
-contributors.
+The licence does not cover the content: the photos, texts, logo and
+registration form belong to the Spielgruppe Spatzehus and may not be reused
+without permission. The map picture is ©
+[OpenStreetMap](https://www.openstreetmap.org/copyright) contributors.
