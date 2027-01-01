@@ -7,24 +7,37 @@ Anything still marked TODO will be asked about rather than guessed.
 
 - Name: Spielgruppe Spatzehus
 - Place (town, venue): Füllinsdorf, Kath. Pfarreizentrum Dreikönig
-- Run by (association, person, parish, ...): led by Sandra Sütterlin and Ebru
-  Yegen (both names are public on the site)
+- Slogan: "Kleine Flügel, grosse Entdeckungen" (line above the main heading)
+- Run by (association, person, parish, ...): Verein Spielgruppe Spatzehus; led
+  by the certified playgroup leaders Sandra Sütterlin and Ebru Yegen (both
+  names are public on the site)
 - Age range of the children: from 2½ years until kindergarten
-- Group size and number of leaders: TODO
+- Group size and number of leaders: aim of 5 to 10 children with two leaders
 - What a session looks like (free play, crafts, outdoors, snack, ...): TODO
-- Anything that makes it special (forest days, bilingual, ...): TODO
+- Anything that makes it special (forest days, bilingual, ...): since August
+  2025 a cantonally recognised offer of early language support (Kanton
+  Basel-Landschaft). Not mentioned on the main page yet.
 
 ## Practical information
 
 - Days and times: Tuesday and Thursday, 9:00–11:30
-- Term dates and holidays: TODO
-- Prices (per session, per term, trial session): CHF 550 per semester (half a
-  year) for one morning a week. The site links to the municipality's page on
-  early language support (reduced fee for children who need it). A trial morning is possible.
-- What children should bring: TODO, will follow
+- Terms (Rahmenbedingungen): valid from 1 January 2027. The source is the PDF
+  (`site/assets/rahmenbedingungen.pdf`); `site/rahmenbedingungen.html` carries
+  the same text unchanged, in the formal "Sie". Change both together.
+- Term dates and holidays: the playgroup year starts after the summer holidays
+  in August. No playgroup during the Füllinsdorf school holidays and on public
+  holidays.
+- Prices (per session, per term, trial session): per semester (half a year)
+  CHF 550 for one morning a week, CHF 1'100 for two. The site links to the
+  municipality's page on early language support (reduced fee for children who
+  need it). A trial morning is possible.
+- What children should bring: small rucksack or playgroup bag, Znüni in a box,
+  water bottle, slippers, spare clothes if needed; comfortable clothes that may
+  get dirty.
 - How to register (email, phone, form, waiting list): paper registration form
-  (one or two mornings a week), signed and returned by post to the leader; the
-  registration is binding and reserves a place. Decided flow: parents first
+  (one or two mornings a week), signed and returned by post to the leader or by
+  email; the registration is binding and reserves a place. The form itself only
+  mentions the postal address. Decided flow: parents first
   write through the contact form on the site (question or interest in a place),
   then finalise with the paper form, offered as a PDF download
   (`site/assets/anmeldeformular.pdf`). The form carries the leader's postal
@@ -39,15 +52,20 @@ Anything still marked TODO will be asked about rather than guessed.
   Mühlemattstrasse 2, 4414 Füllinsdorf
 - Parking: free, under the building, any space. No description of the entrance
   on the site; it is easy to find.
-- Who is named as responsible for the site (imprint): nobody; the line was
-  removed from the footer on request
+- Who is named as responsible for the site (imprint): no person; the line was
+  removed from the footer on request. The privacy page names the Verein
+  Spielgruppe Spatzehus with the venue address and the public email address.
 
 ## Site
 
 - Language(s): German (Swiss spelling, no ß)
 - Domain: spatzehus.ch (bought; DNS records set at the registrar)
 - Hosting: GitHub Pages
-- Pages wanted beyond the one-page start (team, gallery, news, downloads): TODO
+- Pages wanted beyond the one-page start (team, gallery, news, downloads):
+  `rahmenbedingungen.html` (terms) and `datenschutz.html` (privacy), both linked
+  from the footer. Others: TODO
+- Privacy page: written in "du". It names GitHub Pages (USA) as host and
+  Un-static (Germany) as form service. Update it when a service changes.
 
 ## Look and tone
 

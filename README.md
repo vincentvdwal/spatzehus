@@ -19,9 +19,12 @@ Then open http://localhost:8000.
 - `site/index.html`: the page itself, in German.
 - `site/danke.html`: the thank-you page shown after the contact form is sent.
 - `site/404.html`: the page shown for addresses that do not exist.
+- `site/rahmenbedingungen.html`: the terms of the playgroup. The same text is
+  in `site/assets/rahmenbedingungen.pdf`; change both together.
+- `site/datenschutz.html`: the privacy policy.
 - `site/styles.css`: all styles. Colours, spacing and fonts are variables at the top.
-- `site/assets/`: photos, the map picture, the sparrow logo and the registration
-  form (PDF).
+- `site/assets/`: photos, the map picture, the sparrow logo, the registration
+  form and the terms (both PDF).
 - `docs/BRIEF.md`: the facts about the playgroup and the decisions still open.
 
 ## Contact form
@@ -33,8 +36,8 @@ form asks for a name, an email address and a message, nothing about the child.
 The redirect to the thank-you page and the spam protection are set in the
 Un-static dashboard, not in this repository.
 
-Registration itself stays on paper: parents download the form, sign it and post
-it back.
+Registration itself stays on paper: parents download the form, sign it and send
+it back by post or email.
 
 ## Changing content
 
@@ -52,7 +55,7 @@ Every push to `main` publishes the `site/` folder to spatzehus.ch.
 The code (HTML, CSS and the deployment workflow) is released under the
 [MIT licence](LICENSE).
 
-The licence does not cover the content: the photos, texts, logo and
-registration form belong to the Spielgruppe Spatzehus and may not be reused
+The licence does not cover the content: the photos, texts, logo,
+registration form and terms belong to the Spielgruppe Spatzehus and may not be reused
 without permission. The map picture is ©
 [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors.

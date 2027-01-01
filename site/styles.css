@@ -356,6 +356,51 @@ img {
   margin-top: var(--space-4);
 }
 
+.plain-list {
+  max-width: 40rem;
+  margin: 0 0 var(--space-2);
+  padding-left: 1.25rem;
+}
+
+/* Text pages: Rahmenbedingungen, Datenschutz */
+.prose > * {
+  max-width: 42rem;
+}
+
+.prose h1 {
+  font-size: clamp(1.8rem, 6vw, 2.6rem);
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+
+.prose h2 {
+  margin-top: var(--space-4);
+  font-size: 1.35rem;
+}
+
+.prose h2::after {
+  content: none;
+}
+
+.prose ul {
+  margin: 0 0 var(--space-2);
+  padding-left: 1.25rem;
+}
+
+.prose .info-table td:last-child,
+.prose .info-table th:last-child {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.back {
+  margin-top: var(--space-4);
+}
+
+.nowrap {
+  white-space: nowrap;
+}
+
 .contact-form {
   max-width: 34rem;
   margin-block: var(--space-3);
