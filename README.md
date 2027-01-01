@@ -21,6 +21,7 @@ Then open http://localhost:8000.
 - `site/404.html`: the page shown for addresses that do not exist.
 - `site/rahmenbedingungen.html`: the terms of the playgroup. The same text is
   in `site/assets/rahmenbedingungen.pdf`; change both together.
+- `site/sprachfoerderkonzept.html`: the language support concept.
 - `site/datenschutz.html`: the privacy policy.
 - `site/styles.css`: all styles. Colours, spacing and fonts are variables at the top.
 - `site/assets/`: photos, the map picture, the sparrow logo, the registration

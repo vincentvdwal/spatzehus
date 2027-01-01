@@ -13,10 +13,14 @@ Anything still marked TODO will be asked about rather than guessed.
   names are public on the site)
 - Age range of the children: from 2½ years until kindergarten
 - Group size and number of leaders: aim of 5 to 10 children with two leaders
-- What a session looks like (free play, crafts, outdoors, snack, ...): TODO
+- What a session looks like (free play, crafts, outdoors, snack, ...): greeting,
+  free play, Znüni, creative work, circle and singing rounds (rhymes, songs,
+  picture books), closing round. From the playgroup's Sprachförderkonzept
+  (dated October 2025). Whether the group goes
+  outside: TODO (the concept mentions "in der Natur", nothing else does).
 - Anything that makes it special (forest days, bilingual, ...): since August
   2025 a cantonally recognised offer of early language support (Kanton
-  Basel-Landschaft). Not mentioned on the main page yet.
+  Basel-Landschaft). On the main page under "Sprache fördern".
 
 ## Practical information
 
@@ -62,10 +66,19 @@ Anything still marked TODO will be asked about rather than guessed.
 - Domain: spatzehus.ch (bought; DNS records set at the registrar)
 - Hosting: GitHub Pages
 - Pages wanted beyond the one-page start (team, gallery, news, downloads):
-  `rahmenbedingungen.html` (terms) and `datenschutz.html` (privacy), both linked
-  from the footer. Others: TODO
-- Privacy page: written in "du". It names GitHub Pages (USA) as host and
-  Un-static (Germany) as form service. Update it when a service changes.
+  `rahmenbedingungen.html` (terms), `sprachfoerderkonzept.html` (language
+  support concept) and `datenschutz.html` (privacy), all linked from the
+  footer. Others: TODO
+- Official documents on the site are in the formal "Sie": terms, privacy
+  policy and language support concept. The main page stays in "du".
+- Privacy page (`datenschutz.html`): the playgroup's own Datenschutzerklärung
+  (dated January 2027), extended with what its PDF lacked: the host (GitHub
+  Pages, USA), the country of the form service (Un-static, Germany), no
+  cookies, contact by form or email, and the remaining fields of the
+  registration form. The page is now the complete version; the playgroup's own
+  document should be brought in line. Update the page when a service changes.
+- Language support page (`sprachfoerderkonzept.html`): the playgroup's
+  Sprachförderkonzept (dated October 2025), text unchanged. No PDF on the site.
 
 ## Look and tone
 
@@ -88,7 +101,9 @@ Anything still marked TODO will be asked about rather than guessed.
 - Not used: the story-time photo and the huddle photo from above (children and a
   leader recognisable), and the two gift-mug photos (name cards readable).
 - Consent from parents for recognisable photos of children: none recorded.
-  Until this line says otherwise, no recognisable children on the site.
+  Until this line says otherwise, no recognisable children on the site. The
+  playgroup's own Datenschutzerklärung says the same: recognisable photos only
+  with the parents' explicit consent.
 
 ## Open decisions
 
