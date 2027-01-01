@@ -69,6 +69,10 @@ Anything still marked TODO will be asked about rather than guessed.
   `paedagogik.html` (pedagogy), `sprachfoerderkonzept.html` (language support
   concept), `rahmenbedingungen.html` (terms) and `datenschutz.html` (privacy),
   all linked from the footer. Others: TODO
+- Membership: the playgroup is a member of the Schweizerischer
+  Spielgruppen-LeiterInnen-Verband (SSLV); stated on the pedagogy page.
+- Main page section "Gut zu wissen": language support, pedagogy and what the
+  child brings, as three cards. It has no entry in the navigation.
 - Pedagogy page (`paedagogik.html`): the nine principles of the
   "Spielgruppenpädagogik" brochure by IG Spielgruppen Schweiz (2nd edition
   2019), each with a short text in our own words. The brochure is copyrighted:
